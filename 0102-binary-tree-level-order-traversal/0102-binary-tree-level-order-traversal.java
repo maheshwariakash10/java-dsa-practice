@@ -26,12 +26,12 @@ class Solution {
 
             while(size>0){
                 TreeNode front = Q.poll();
-                 li.add(front.val);
                  if(front.left!=null) Q.offer(front.left);
                  if(front.right!=null) Q.offer(front.right);
-                 size--;
-                 
+                 li.add(front.val);
+                 size--;   
             }
+            
             fl.add(li);
 
         }
