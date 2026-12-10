@@ -589,6 +589,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0226-invert-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0226-invert-binary-tree/) | Easy |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0841-keys-and-rooms](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0841-keys-and-rooms/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/2596-check-knight-tour-configuration/) | Medium |
@@ -600,6 +601,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0112-path-sum/) | Easy |
 | [0226-invert-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0226-invert-binary-tree/) | Easy |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0841-keys-and-rooms](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0841-keys-and-rooms/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/2596-check-knight-tour-configuration/) | Medium |
@@ -625,6 +627,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0226-invert-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0226-invert-binary-tree/) | Easy |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [2236-root-equals-sum-of-children](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/2236-root-equals-sum-of-children/) | Easy |
 ## Binary Tree
@@ -640,6 +643,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0226-invert-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0226-invert-binary-tree/) | Easy |
+| [0515-find-largest-value-in-each-tree-row](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [2236-root-equals-sum-of-children](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/2236-root-equals-sum-of-children/) | Easy |
 <!---LeetCode Topics End-->
