@@ -14,22 +14,27 @@
  * }
  */
 class Solution {
-    int ans=0;
+    
     public int sumNumbers(TreeNode root) {
         if (root == null) return 0;
-        helper(root, 0);
+        int ans= helper(root, 0);
         return ans;        
     }
 
-    public void helper(TreeNode root, int sum  ) {
-
+    public int  helper(TreeNode root, int sum  ) {
+        if( root==null) return 0;
         if(root.left== null && root.right== null){
-            ans+=  sum*10 + root.val; 
-            return ;
+            return  sum*10 + root.val;
         }
         sum= sum*10 + root.val;
-        if(root.left!= null) helper ( root.left , sum);
-        if(root.right!= null) helper ( root.right , sum);
+         
+      
+
+        int leftPath= helper ( root.left , sum);
+        int rightPath=  helper ( root.right , sum);
+
+        return leftPath+rightPath;
+        
 
     } 
 
