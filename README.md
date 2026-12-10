@@ -304,6 +304,7 @@
 | [0022-generate-parentheses](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0022-generate-parentheses/) | Medium |
 | [0125-valid-palindrome](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0242-valid-anagram/) | Easy |
+| [0257-binary-tree-paths](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0257-binary-tree-paths/) | Easy |
 | [0344-reverse-string](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0344-reverse-string/) | Easy |
 | [0389-find-the-difference](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0389-find-the-difference/) | Easy |
 | [0647-palindromic-substrings](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0647-palindromic-substrings/) | Medium |
@@ -487,6 +488,7 @@
 | [0022-generate-parentheses](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0022-generate-parentheses/) | Medium |
 | [0051-n-queens](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0051-n-queens/) | Hard |
 | [0052-n-queens-ii](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0052-n-queens-ii/) | Hard |
+| [0257-binary-tree-paths](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0257-binary-tree-paths/) | Easy |
 | [0980-unique-paths-iii](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0980-unique-paths-iii/) | Hard |
 ## Matrix
 | Problem Name | Difficulty |
@@ -590,6 +592,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0226-invert-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0226-invert-binary-tree/) | Easy |
+| [0257-binary-tree-paths](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0257-binary-tree-paths/) | Easy |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0841-keys-and-rooms](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0841-keys-and-rooms/) | Medium |
 | [0872-leaf-similar-trees](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0872-leaf-similar-trees/) | Easy |
@@ -633,6 +636,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0226-invert-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0226-invert-binary-tree/) | Easy |
+| [0257-binary-tree-paths](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0257-binary-tree-paths/) | Easy |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0872-leaf-similar-trees](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0872-leaf-similar-trees/) | Easy |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
@@ -652,6 +656,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0226-invert-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0226-invert-binary-tree/) | Easy |
+| [0257-binary-tree-paths](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0257-binary-tree-paths/) | Easy |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0872-leaf-similar-trees](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0872-leaf-similar-trees/) | Easy |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
