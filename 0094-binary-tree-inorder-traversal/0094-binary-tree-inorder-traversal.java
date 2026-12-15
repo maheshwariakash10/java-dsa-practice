@@ -15,7 +15,7 @@
  */
 class Solution {
     List<Integer> li= new ArrayList<>();
-
+        // golbal bana dete he tho pass karne ki jarart hi nahi padti 
     public List<Integer> inorderTraversal(TreeNode root) {
         if(root==null) return li;
         inorderTraversal(root.left);
