@@ -14,13 +14,20 @@
  * }
  */
 class Solution {
-    List<Integer> li = new ArrayList<>();
+    // non recursive code using a stack for interavie approch for rooty,left ,right
     public List<Integer> preorderTraversal(TreeNode root) {
-        if(root== null) return li;
-        li.add(root.val);
-
-        preorderTraversal(root.left);
-        preorderTraversal(root.right);
-        return li;        
+        List<Integer> ans= new ArrayList<>();
+        if(root==null) return ans;
+        Stack<TreeNode> st= new Stack<>();
+        st.push(root);
+        while(!st.isEmpty()){
+            TreeNode x= st.pop();
+            ans.add(x.val);
+            if( x.right!= null) st.push(x.right);
+            if( x.left!= null) st.push(x.left);
+        }
+        
+    return ans;
     }
-}
+    
+}   
