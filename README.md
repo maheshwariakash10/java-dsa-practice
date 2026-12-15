@@ -594,6 +594,7 @@
 | [0226-invert-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0226-invert-binary-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0257-binary-tree-paths/) | Easy |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
+| [0572-subtree-of-another-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0841-keys-and-rooms](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0841-keys-and-rooms/) | Medium |
 | [0872-leaf-similar-trees](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0872-leaf-similar-trees/) | Easy |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
@@ -638,6 +639,7 @@
 | [0226-invert-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0226-invert-binary-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0257-binary-tree-paths/) | Easy |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
+| [0572-subtree-of-another-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0872-leaf-similar-trees/) | Easy |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [2236-root-equals-sum-of-children](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/2236-root-equals-sum-of-children/) | Easy |
@@ -658,7 +660,16 @@
 | [0226-invert-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0226-invert-binary-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0257-binary-tree-paths/) | Easy |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
+| [0572-subtree-of-another-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0872-leaf-similar-trees/) | Easy |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [2236-root-equals-sum-of-children](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/2236-root-equals-sum-of-children/) | Easy |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0572-subtree-of-another-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0572-subtree-of-another-tree/) | Easy |
+## Hash Function
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0572-subtree-of-another-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0572-subtree-of-another-tree/) | Easy |
 <!---LeetCode Topics End-->
