@@ -14,21 +14,22 @@
  * }
  */
 class Solution {
-    int sum =0; 
+    
     public int sumOfLeftLeaves(TreeNode root) {
-        ckm(root, false);
-        return sum;
+        
+        return ckm(root, false);
     }
-    public void ckm(TreeNode root , boolean check) {
-        if(root == null) return;
+    public int  ckm(TreeNode root , boolean check) {
+        if(root == null) return 0;
 
         // Check if current node is a leaf
-        if(root.left == null && root.right == null && check==true) {
-            sum += root.val;
-            return;
+        if(root.left == null && root.right == null ) {
+            
+            return (check==true)? root.val : 0;
         }
 
-        ckm(root.left, true);
-        ckm(root.right, false);
+        int left =ckm(root.left, true);
+        int right = ckm(root.right, false);
+        return left+ right;
     }
 }
