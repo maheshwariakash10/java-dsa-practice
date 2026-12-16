@@ -14,15 +14,28 @@
  * }
  */
 class Solution {
-    List<Integer> li= new ArrayList<>();
-        // golbal bana dete he tho pass karne ki jarart hi nahi padti 
     public List<Integer> inorderTraversal(TreeNode root) {
+        Stack<TreeNode> st= new Stack<>();
+        ArrayList<Integer> li= new ArrayList<>();
         if(root==null) return li;
-        inorderTraversal(root.left);
-        li.add(root.val);
-        inorderTraversal(root.right);
-        return li;
+        
+        TreeNode tp= root;
+        while(true){
+            if( tp!= null){
+                st.push(tp);
+                tp= tp.left;
+            }
+            else{// matalab tp mera null ho gaya he 
+                if(st.isEmpty()) break;
+                 tp= st.pop();
+                 li.add(tp.val);
+                 tp= tp.right;
 
+            }
+
+            
+        }
+            return li;
+        
     }
-    
 }
