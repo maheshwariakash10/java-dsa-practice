@@ -139,6 +139,7 @@
 | [0191-number-of-1-bits](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0191-number-of-1-bits/) | Easy |
 | [0215-kth-largest-element-in-an-array](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
+| [1382-balance-a-binary-search-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -349,6 +350,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1323-maximum-69-number](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/1323-maximum-69-number/) | Easy |
+| [1382-balance-a-binary-search-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -601,6 +603,7 @@
 | [0637-average-of-levels-in-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0841-keys-and-rooms](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0841-keys-and-rooms/) | Medium |
 | [0872-leaf-similar-trees](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0872-leaf-similar-trees/) | Easy |
+| [1382-balance-a-binary-search-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/2596-check-knight-tour-configuration/) | Medium |
 ## Breadth-First Search
@@ -652,6 +655,7 @@
 | [0572-subtree-of-another-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0872-leaf-similar-trees/) | Easy |
+| [1382-balance-a-binary-search-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [2236-root-equals-sum-of-children](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/2236-root-equals-sum-of-children/) | Easy |
 ## Binary Tree
@@ -677,6 +681,7 @@
 | [0572-subtree-of-another-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0872-leaf-similar-trees](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0872-leaf-similar-trees/) | Easy |
+| [1382-balance-a-binary-search-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [2236-root-equals-sum-of-children](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/2236-root-equals-sum-of-children/) | Easy |
 ## String Matching
@@ -691,4 +696,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0543-diameter-of-binary-tree/) | Easy |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1382-balance-a-binary-search-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 <!---LeetCode Topics End-->
