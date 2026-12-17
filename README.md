@@ -606,6 +606,7 @@
 | [1382-balance-a-binary-search-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/2596-check-knight-tour-configuration/) | Medium |
+| [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/3997-count-dominant-nodes-in-a-binary-tree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -658,6 +659,7 @@
 | [1382-balance-a-binary-search-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [2236-root-equals-sum-of-children](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/2236-root-equals-sum-of-children/) | Easy |
+| [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/3997-count-dominant-nodes-in-a-binary-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -684,6 +686,7 @@
 | [1382-balance-a-binary-search-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [2236-root-equals-sum-of-children](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/2236-root-equals-sum-of-children/) | Easy |
+| [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/3997-count-dominant-nodes-in-a-binary-tree/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
