@@ -450,6 +450,7 @@
 | [0020-valid-parentheses](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0020-valid-parentheses/) | Easy |
 | [0042-trapping-rain-water](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0042-trapping-rain-water/) | Hard |
 | [0094-binary-tree-inorder-traversal](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0232-implement-queue-using-stacks/) | Easy |
@@ -519,6 +520,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0023-merge-k-sorted-lists](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0141-linked-list-cycle](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0141-linked-list-cycle/) | Easy |
 | [0203-remove-linked-list-elements](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0206-reverse-linked-list/) | Easy |
@@ -591,6 +593,7 @@
 | [0110-balanced-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0112-path-sum/) | Easy |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0129-sum-root-to-leaf-numbers](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
@@ -646,6 +649,7 @@
 | [0110-balanced-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0112-path-sum/) | Easy |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0129-sum-root-to-leaf-numbers](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
@@ -674,6 +678,7 @@
 | [0110-balanced-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0112-path-sum/) | Easy |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
 | [0129-sum-root-to-leaf-numbers](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0129-sum-root-to-leaf-numbers/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/maheshwariakash10-commits/java-dsa-practice/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
